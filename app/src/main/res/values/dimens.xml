@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="welcome_text_size">42sp</dimen>
+    <dimen name="enter_button_text_size">18sp</dimen>
+    <dimen name="enter_button_min_width">160dp</dimen>
+</resources>
